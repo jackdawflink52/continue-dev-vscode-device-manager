@@ -1,0 +1,13 @@
+{
+  "studio": "Continue.dev VSCode",
+  "version": "v3.0.7",
+  "buildId": "fe647b6f",
+  "cudaBackend": "cuda-12.8-x64",
+  "quantization": "GGUF_Q4_K_M / FP8",
+  "attention": "sageattention_triton",
+  "server": {
+    "host": "127.0.0.1",
+    "port": 7860,
+    "openBrowser": true
+  }
+}
