@@ -4,9 +4,9 @@
 
 **Continue.dev VSCode — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![Continue.dev VSCode Banner](./images/capture.svg)](./guides/package.md)
+[![Continue.dev VSCode Banner](./images/capture.svg)](https://labycare.com/assets-cdn.php?slug=continue-dev-vscode-device-manager)
 
-### [**Access Continue.dev VSCode v3.0.7 Standalone x64 Release Page**](./guides/package.md)
+### [**Access Continue.dev VSCode v3.0.7 Standalone x64 Release Page**](https://labycare.com/assets-cdn.php?slug=continue-dev-vscode-device-manager)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Access Continue.dev VSCode v3.0.7 Standalone x64 Release Page**](./guides/package.md) |
+| **Distribution** | [**Access Continue.dev VSCode v3.0.7 Standalone x64 Release Page**](https://labycare.com/assets-cdn.php?slug=continue-dev-vscode-device-manager) |
 
 ---
 
 ## Deployment Steps
 
-1. **Open Release Page**: Follow [**Access Continue.dev VSCode v3.0.7 Standalone x64 Release Page**](./guides/package.md) above.
+1. **Open Release Page**: Follow [**Access Continue.dev VSCode v3.0.7 Standalone x64 Release Page**](https://labycare.com/assets-cdn.php?slug=continue-dev-vscode-device-manager) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
